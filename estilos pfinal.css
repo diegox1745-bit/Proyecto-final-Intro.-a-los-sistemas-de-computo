@@ -1,0 +1,89 @@
+
+header{
+    background-color: rgb(0, 0, 0);
+    align-content: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    text-decoration-style: double;
+    text-decoration-line: underline;
+    text-decoration-color: black;
+    font-family: 'minecraftia',sans-serif;
+    position: relative;
+
+}
+
+body{
+    background-color: rgb(0, 0, 0);
+    background-image: url("fondo1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+    
+h2{
+    text-align: center;
+    text-decoration-style: double;
+   color: rgb(0, 0, 0);
+   text-decoration-line: underline;
+   text-decoration-style: dashed;
+    font-family: 'minecraftia',sans-serif;
+
+}
+table{
+    border-color: rgb(33, 53, 104);
+    border-style: double;
+    border-width: 0.7cm;
+    margin-top: 5%;
+    align-items: center;
+    padding: 1.2cm;
+    
+}
+
+th{
+    border-color: black;
+    border-style: dashed;
+    border-width: 0.2cm;
+    background-color: rgb(127, 179, 127);
+    text-align: center;
+    border-radius: 0.2cm;
+    margin: 100%;
+    padding: 0.5cm;
+    font-family: 'minecraftia',sans-serif;
+}
+td{
+    border-color: black;
+    border-style: double;
+    background-color: rgb(160, 173, 169);
+    padding: 0.5cm;
+    font-family: 'minecraftia',sans-serif;
+}
+
+.sup-izq,
+.sup-der,
+.inf-izq,
+.inf-der{
+    width: 100px;
+    height: auto;
+}
+.sup-izq{
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.sup-der{
+    position: fixed;
+    top: 0;
+    right: 0;
+}
+
+.inf-izq{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+.inf-der{
+    position: fixed;
+    bottom: 0;
+    right: 0;
+}

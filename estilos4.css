@@ -1,0 +1,39 @@
+body{
+    background-image: url(fondo6.jpg);
+    font-family: 'minecraftia',sans-serif;
+    text-align: left;
+    color: white;
+}
+header{
+    text-align: center;
+}
+table{
+    border-style: groove;
+    border-color: rgb(41, 40, 53);
+    padding: 0.5cm;
+    border-width: 0.3cm;
+    background-color: black;
+}
+th{
+    border-style: groove;
+    border-color: rgb(41, 40, 53);
+    border-width: 0.2cm;
+    font-size: 0.7cm;
+    font-family: 'minecraftia',sans-serif;
+}
+td{
+    border-style: groove;
+    border-color: rgb(41, 40, 53);
+    border-width: 0.2cm;
+    font-family: 'minecraftia',sans-serif;
+    font-size: 0.5cm;
+}
+h1{
+    background-color: rgb(62, 62, 193);
+    border-radius: 0.5cm;
+    padding: 0.3cm;
+}
+h3{
+    background-color: rgb(41, 40, 53);
+    padding: 0.3cm;
+}

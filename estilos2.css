@@ -1,0 +1,50 @@
+body{
+    background-image: url(fondo3.jpg);
+
+}
+header{
+    text-align: center;
+    padding: 0cm;
+}
+h1{
+    background-color: rgb(3, 3, 15);
+    padding: 0.7cm;
+    color: white;
+    border-style: groove;
+    border-width: 0.3cm;
+    font-family: 'minecraftia',sans-serif;
+    border-color: rgb(21, 21, 101);
+}
+table{
+    border-style: groove;
+    border-color: white;
+    border-width: 0.4cm;
+    border-color: rgb(21, 21, 101);
+}
+th{
+    border-style: groove;
+    border-width: 0.1cm;
+    background-color: rgb(52, 180, 171);
+    text-align: center;
+    font-size: 1cm;
+    font-family: 'minecraftia',sans-serif;
+    border-color: rgb(21, 21, 101);
+}
+td{
+    padding: 0.2cm;
+    border-style: groove;
+    border-width: 0.1cm;
+    background-color: rgb(52, 180, 171);
+    font-size: 0.8cm;
+    font-family: 'minecraftia',sans-serif;
+    border-color: rgb(21, 21, 101);
+}
+h3{
+    background-color: rgb(3, 3, 15);
+    padding: 0.7cm;
+    color: white;
+    border-style: groove;
+    border-width: 0.3cm;
+    font-family: 'minecraftia',sans-serif;
+    border-color: rgb(21, 21, 101);
+}

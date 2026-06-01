@@ -1,0 +1,76 @@
+header{
+    background-image: url("fondotab.jpg");
+    padding: 1cm;
+    font-family: 'minecraftia',sans-serif;
+    border-radius: 1cm;
+    text-align: center;
+    font-size: large;
+    border-style: dashed;
+    border-width: 0.2cm;
+}
+body{
+    background-image: url("fondo2.jpg");
+    font-family: 'minecraftia',sans-serif;
+    border-radius: 1cm;
+}
+table{
+    padding: 0.2cm;
+    margin: auto;
+    border-style: groove;
+    border-color: rgb(68, 35, 9);
+    border-radius: 0.2cm;
+    font-size: 1cm;
+    font-family: 'minecraftia',sans-serif;
+    margin-top: 1cm;
+    background-color: black;
+
+}
+th{
+    border-style: groove;
+    border-color: rgb(68, 35, 9);
+    font-family: 'minecraftia',sans-serif;
+    padding: 0.5cm;
+    text-align: center;
+    font-size: 1cm;
+    background-image: url("fondotab.jpg");
+}
+tbody{
+    background-image: url("fondotab.jpg");
+    font-family: 'minecraftia',sans-serif;
+    border-style: groove;
+    border-color: rgb(68, 35, 9);
+    border-radius: 0.5cm;
+}
+td{
+    background-image: url("fondotab.jpg");
+    font-family: 'minecraftia',sans-serif;
+    border-style: groove;
+    border-color: rgb(68, 35, 9);
+    border-radius: 0.5cm;
+    font-size: 0.8cm;
+}
+h1{
+    font-family: 'minecraftia',sans-serif;
+    background-image: url("fondotab.jpg");
+    padding: 0.4cm;
+    border-radius: 0.7cm;
+
+}
+h2{
+    font-family: 'minecraftia',sans-serif;
+    background-image: url("fondotab.jpg");
+    padding: 0.2cm;
+    border-radius: 0.7cm;
+    border-style: dashed;
+    border-color: black;
+    border-width: 0.1cm;
+}
+h3{
+    font-family: 'minecraftia',sans-serif;
+    background-image: url("fondotab.jpg");
+    padding: 0.2cm;
+    border-radius: 0.7cm;
+    border-style: dashed;
+    border-color: black;
+    border-width: 0.1cm;
+}
